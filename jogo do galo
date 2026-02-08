@@ -1,0 +1,2 @@
+git init                         # Inicializa o repositório local do Git
+git remote add origin https://github.com/sneze87/jogo-do-galo.git
